@@ -1,0 +1,248 @@
+{
+  "eval_size": 20,
+  "decisions_api": {
+    "model": "gemini-decision-1",
+    "intent_accuracy": 1.0,
+    "latency_ms": {
+      "min": 222.4,
+      "p50": 257.4,
+      "p95": 298.8,
+      "max": 329.3
+    },
+    "output_tokens_per_call": 0,
+    "rows": [
+      {
+        "utterance": "hi i want to book a flight to goa for two people next weekend",
+        "expected": "new_booking",
+        "predicted": "new_booking",
+        "confidence": 0.999,
+        "action": "route:new_booking",
+        "correct": true,
+        "latency_ms": 329.3,
+        "input_tokens": 373,
+        "output_tokens": 0
+      },
+      {
+        "utterance": "can i get a quote for a new broadband connection at my flat",
+        "expected": "new_booking",
+        "predicted": "new_booking",
+        "confidence": 0.953,
+        "action": "route:new_booking",
+        "correct": true,
+        "latency_ms": 280.3,
+        "input_tokens": 372,
+        "output_tokens": 0
+      },
+      {
+        "utterance": "yeah so i need three tickets for the concert on the 20th",
+        "expected": "new_booking",
+        "predicted": "new_booking",
+        "confidence": 0.997,
+        "action": "route:new_booking",
+        "correct": true,
+        "latency_ms": 244.7,
+        "input_tokens": 374,
+        "output_tokens": 0
+      },
+      {
+        "utterance": "i need to move my thursday flight to friday morning",
+        "expected": "modify_booking",
+        "predicted": "modify_booking",
+        "confidence": 1.0,
+        "action": "route:modify_booking",
+        "correct": true,
+        "latency_ms": 281.4,
+        "input_tokens": 369,
+        "output_tokens": 0
+      },
+      {
+        "utterance": "can you add an extra bag to my booking",
+        "expected": "modify_booking",
+        "predicted": "modify_booking",
+        "confidence": 0.994,
+        "action": "route:modify_booking",
+        "correct": true,
+        "latency_ms": 280.3,
+        "input_tokens": 368,
+        "output_tokens": 0
+      },
+      {
+        "utterance": "my seat selection is wrong, i wanted a window seat not aisle",
+        "expected": "modify_booking",
+        "predicted": "modify_booking",
+        "confidence": 0.992,
+        "action": "route:modify_booking",
+        "correct": true,
+        "latency_ms": 243.9,
+        "input_tokens": 372,
+        "output_tokens": 0
+      },
+      {
+        "utterance": "i want to cancel my trip to delhi, something came up",
+        "expected": "cancel_booking",
+        "predicted": "cancel_booking",
+        "confidence": 0.994,
+        "action": "route:cancel_booking",
+        "correct": true,
+        "latency_ms": 279.6,
+        "input_tokens": 371,
+        "output_tokens": 0
+      },
+      {
+        "utterance": "if i cancel my hotel booking will i get the full refund back",
+        "expected": "cancel_booking",
+        "predicted": "cancel_booking",
+        "confidence": 0.794,
+        "action": "route:cancel_booking",
+        "correct": true,
+        "latency_ms": 265.3,
+        "input_tokens": 372,
+        "output_tokens": 0
+      },
+      {
+        "utterance": "you charged my card twice for the same order last week",
+        "expected": "billing",
+        "predicted": "billing",
+        "confidence": 0.994,
+        "action": "route:billing",
+        "correct": true,
+        "latency_ms": 284.4,
+        "input_tokens": 370,
+        "output_tokens": 0
+      },
+      {
+        "utterance": "i still havent received the refund you promised two weeks ago",
+        "expected": "billing",
+        "predicted": "billing",
+        "confidence": 0.991,
+        "action": "route:billing",
+        "correct": true,
+        "latency_ms": 256.3,
+        "input_tokens": 370,
+        "output_tokens": 0
+      },
+      {
+        "utterance": "why is my bill higher this month, it was 999 before and now its 1400",
+        "expected": "billing",
+        "predicted": "billing",
+        "confidence": 0.994,
+        "action": "route:billing",
+        "correct": true,
+        "latency_ms": 231.9,
+        "input_tokens": 382,
+        "output_tokens": 0
+      },
+      {
+        "utterance": "the app keeps crashing whenever i try to make a payment",
+        "expected": "technical_support",
+        "predicted": "technical_support",
+        "confidence": 0.913,
+        "action": "route:technical_support",
+        "correct": true,
+        "latency_ms": 252.3,
+        "input_tokens": 370,
+        "output_tokens": 0
+      },
+      {
+        "utterance": "my internet has been down since yesterday evening",
+        "expected": "technical_support",
+        "predicted": "technical_support",
+        "confidence": 0.996,
+        "action": "route:technical_support",
+        "correct": true,
+        "latency_ms": 231.3,
+        "input_tokens": 367,
+        "output_tokens": 0
+      },
+      {
+        "utterance": "i cant log in, it says invalid otp every single time",
+        "expected": "technical_support",
+        "predicted": "technical_support",
+        "confidence": 0.964,
+        "action": "route:technical_support",
+        "correct": true,
+        "latency_ms": 262.3,
+        "input_tokens": 371,
+        "output_tokens": 0
+      },
+      {
+        "utterance": "get me a real person on the line right now",
+        "expected": "speak_to_human",
+        "predicted": "speak_to_human",
+        "confidence": 0.999,
+        "action": "escalate_human",
+        "correct": true,
+        "latency_ms": 222.4,
+        "input_tokens": 369,
+        "output_tokens": 0
+      },
+      {
+        "utterance": "i dont want to talk to a bot, transfer me to an agent please",
+        "expected": "speak_to_human",
+        "predicted": "speak_to_human",
+        "confidence": 0.996,
+        "action": "escalate_human",
+        "correct": true,
+        "latency_ms": 258.5,
+        "input_tokens": 374,
+        "output_tokens": 0
+      },
+      {
+        "utterance": "what time does your office close today",
+        "expected": "other",
+        "predicted": "other",
+        "confidence": 0.957,
+        "action": "route:other",
+        "correct": true,
+        "latency_ms": 297.2,
+        "input_tokens": 366,
+        "output_tokens": 0
+      },
+      {
+        "utterance": "do you guys have a branch in whitefield",
+        "expected": "other",
+        "predicted": "other",
+        "confidence": 0.947,
+        "action": "route:other",
+        "correct": true,
+        "latency_ms": 251.0,
+        "input_tokens": 368,
+        "output_tokens": 0
+      },
+      {
+        "utterance": "actually make it two bags instead of one",
+        "expected": "modify_booking",
+        "predicted": "modify_booking",
+        "confidence": 0.999,
+        "action": "route:modify_booking",
+        "correct": true,
+        "latency_ms": 243.1,
+        "input_tokens": 399,
+        "output_tokens": 0
+      },
+      {
+        "utterance": "yes cancel it, i cant make it anymore",
+        "expected": "cancel_booking",
+        "predicted": "cancel_booking",
+        "confidence": 0.999,
+        "action": "route:cancel_booking",
+        "correct": true,
+        "latency_ms": 249.5,
+        "input_tokens": 403,
+        "output_tokens": 0
+      }
+    ]
+  },
+  "generative_baseline": {
+    "model": "gemini-3.1-flash-lite",
+    "accuracy": 1.0,
+    "unparseable_responses": 0,
+    "failed_calls": [],
+    "latency_ms": {
+      "min": 586.4,
+      "p50": 1230.4,
+      "p95": 5849.6,
+      "max": 7476.9
+    }
+  }
+}
